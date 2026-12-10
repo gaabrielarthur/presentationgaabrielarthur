@@ -1,4 +1,4 @@
-Portfólio web responsivo desenvolvido para apresentar meus projetos, trajetória na graduação em **Análise e Desenvolvimento de Sistemas (ADS)** e principais competências em desenvolvimento **Full Stack**, com foco especial em **Back-end e Banco de Dados**.
+Portfólio web responsivo desenvolvido para apresentar meus projetos, trajetória na graduação em **Análise e Desenvolvimento de Sistemas (ADS)** e principais competências em desenvolvimento **Full Stack**, com foco especial em **Front end web responsivo**.
 
 ## Demonstração Online
 
